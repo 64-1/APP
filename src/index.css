@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-pup-primary: #6d5acd;
+  --color-pup-primary-deep: #5548b0;
+  --color-pup-mint: #5eead4;
+  --color-pup-mint-soft: #ccfbf1;
+  --color-pup-teal: #2dd4bf;
+  --color-pup-surface: #faf9ff;
+  --color-pup-card: #ffffff;
+  --color-pup-muted: #6b6478;
+  --shadow-pup-soft: 0 4px 24px -4px rgb(109 90 205 / 0.12),
+    0 12px 32px -8px rgb(15 23 42 / 0.08);
+  --shadow-pup-card: 0 2px 16px -2px rgb(109 90 205 / 0.1);
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: linear-gradient(165deg, #eef2ff 0%, #f5f3ff 40%, #ecfeff 100%);
+}
+
+#root {
+  min-height: 100svh;
+}
